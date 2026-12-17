@@ -9,8 +9,7 @@ body{margin:0;background:#0e1118;padding:14px;font-family:-apple-system,BlinkMac
 #ra{--bg:#0e1118;--pnl:#161b25;--pnl2:#1d2432;--bd:#2b3444;--fg:#e7ebf2;--mut:#8a94a6;--acc:#e0303a;--blu:#3b82f6;
  max-width:1100px;margin:0 auto;background:var(--bg);color:var(--fg);font:13px/1.45 inherit;border-radius:10px;overflow:hidden;position:relative;text-align:left}
 #ra *{box-sizing:border-box}
-#ra a{color:var(--blu);text-decoration:none}
-#ra a:hover{text-decoration:underline}
+#ra a{color:var(--blu);text-decoration:none}#ra a:hover{text-decoration:underline}
 #ra button{font:inherit;cursor:pointer}
 .topbar{display:flex;align-items:center;gap:10px;padding:10px 12px;background:var(--pnl);border-bottom:2px solid var(--acc)}
 .logo{display:flex;align-items:center;gap:7px;cursor:pointer;flex:0 0 auto;font-size:17px;letter-spacing:-.4px}
@@ -20,10 +19,8 @@ body{margin:0;background:#0e1118;padding:14px;font-family:-apple-system,BlinkMac
 .searchbox input:focus{outline:none;border-color:var(--blu)}
 .searchbox button{background:var(--blu);border:0;color:#fff;border-radius:6px;padding:0 14px;font-size:12px;font-weight:500}
 .ac{position:absolute;top:100%;left:0;right:70px;background:var(--pnl2);border:1px solid var(--bd);border-top:0;border-radius:0 0 6px 6px;z-index:40;display:none;max-height:260px;overflow:auto}
-.ac.on{display:block}
-.ac div{padding:6px 10px;font-size:12px;display:flex;justify-content:space-between;cursor:pointer;color:var(--fg)}
-.ac div:hover,.ac div.sel{background:var(--blu);color:#fff}
-.ac .c{color:var(--mut);font-size:10px;font-family:ui-monospace,monospace}
+.ac.on{display:block}.ac div{padding:6px 10px;font-size:12px;display:flex;justify-content:space-between;cursor:pointer}
+.ac div:hover{background:var(--blu);color:#fff}.ac .c{color:var(--mut);font-size:10px;font-family:ui-monospace,monospace}
 .tb-right{display:flex;gap:6px;align-items:center;flex:0 0 auto}
 .tb-right select{background:var(--pnl2);border:1px solid var(--bd);color:var(--fg);border-radius:5px;padding:6px;font-size:11px}
 .ico{background:var(--pnl2);border:1px solid var(--bd);color:var(--fg);border-radius:5px;width:30px;height:30px;font-size:13px;position:relative}
@@ -32,42 +29,33 @@ body{margin:0;background:#0e1118;padding:14px;font-family:-apple-system,BlinkMac
 #favc.on{display:block}
 .navrow{display:flex;gap:2px;background:var(--pnl);padding:0 8px;border-bottom:1px solid var(--bd);align-items:center;flex-wrap:wrap}
 .navrow a{font-size:12px;color:var(--mut);padding:8px 10px;border-bottom:2px solid transparent;margin-bottom:-1px}
-.navrow a.on{color:var(--fg);border-bottom-color:var(--blu)}
-.navrow a:hover{text-decoration:none;color:var(--fg)}
-.spacer{flex:1}
-.status{font-size:10px;color:var(--mut);font-family:ui-monospace,monospace;padding-right:4px}
+.navrow a.on{color:var(--fg);border-bottom-color:var(--blu)}.navrow a:hover{text-decoration:none;color:var(--fg)}
+.spacer{flex:1}.status{font-size:10px;color:var(--mut);font-family:ui-monospace,monospace;padding-right:4px}
 .status.err{color:#f87171}.status.ok{color:#4ade80}
-.layout{display:grid;grid-template-columns:200px 1fr;gap:14px;padding:14px 12px}
+.layout{display:grid;grid-template-columns:190px 1fr;gap:14px;padding:14px 12px}
 @media(max-width:760px){.layout{grid-template-columns:1fr}aside{order:2}}
-aside{font-size:12px}
 .box{background:var(--pnl);border:1px solid var(--bd);border-radius:8px;padding:10px;margin-bottom:12px}
-.box h4{margin:0 0 8px;font-size:11px;color:var(--mut);font-weight:500;text-transform:lowercase;letter-spacing:.3px}
+.box h4{margin:0 0 8px;font-size:11px;color:var(--mut);font-weight:500;text-transform:lowercase}
 .tagcol{display:flex;flex-direction:column;gap:2px}
-.tagcol a{display:flex;justify-content:space-between;gap:6px;color:var(--fg);font-size:12px;padding:2px 0}
+.tagcol a{display:flex;justify-content:space-between;color:var(--fg);font-size:12px;padding:2px 0}
 .tagcol a:hover{color:var(--blu);text-decoration:none}
 .tagcol .c{color:var(--mut);font-size:10px;font-family:ui-monospace,monospace}
-.syntax{margin:0;padding-left:15px;color:var(--mut);font-size:11px;display:flex;flex-direction:column;gap:4px}
-.syntax code{background:#0a0d13;padding:1px 4px;border-radius:3px;color:#93c5fd;font-size:10px}
-.dim{color:var(--mut);font-weight:400}
-.bar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;flex-wrap:wrap}
+.dim{color:var(--mut)}.bar{display:flex;justify-content:space-between;margin-bottom:10px;flex-wrap:wrap;gap:8px}
 .bar .res{font-size:11px;color:var(--mut);font-family:ui-monospace,monospace}
 .chips{display:flex;gap:4px;flex-wrap:wrap}
-.chip{background:var(--pnl2);border:1px solid var(--bd);border-radius:4px;padding:2px 7px;font-size:11px;color:var(--fg);display:flex;gap:5px;align-items:center}
-.chip b{font-weight:400;color:var(--mut);font-family:ui-monospace,monospace;font-size:10px}
-.chip i{cursor:pointer;color:var(--mut);font-style:normal}
-.chip i:hover{color:var(--acc)}
+.chip{background:var(--pnl2);border:1px solid var(--bd);border-radius:4px;padding:2px 7px;font-size:11px;display:flex;gap:5px;align-items:center}
+.chip i{cursor:pointer;color:var(--mut);font-style:normal}.chip i:hover{color:var(--acc)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 .card{background:var(--pnl);border:1px solid var(--bd);border-radius:6px;overflow:hidden;cursor:pointer;position:relative}
 .card:hover{border-color:var(--blu)}
 .thumb{display:block;width:100%;height:150px;object-fit:cover;background:#0a0d13}
-.rt{position:absolute;top:4px;left:4px;font-size:9px;font-weight:600;padding:1px 5px;border-radius:3px;color:#fff;letter-spacing:.4px}
+.rt{position:absolute;top:4px;left:4px;font-size:9px;font-weight:600;padding:1px 5px;border-radius:3px;color:#fff}
 .rt.explicit{background:var(--acc)}.rt.questionable{background:#d97706}.rt.safe{background:#16a34a}
 .card .ft{padding:4px 6px;font-size:10px;color:var(--mut);display:flex;justify-content:space-between;font-family:ui-monospace,monospace}
-.card .sv{color:var(--acc);font-size:10px;cursor:pointer}
+.card .sv{color:var(--acc);cursor:pointer}
 .vid{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(0,0,0,.6);border-radius:50%;width:26px;height:26px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:10px;pointer-events:none}
 .more{width:100%;margin-top:10px;padding:11px;background:var(--pnl);border:1px solid var(--bd);color:var(--fg);border-radius:6px;font-size:12px}
-.more:hover{border-color:var(--blu)}
-.more:disabled{opacity:.5}
+.more:hover{border-color:var(--blu)}.more:disabled{opacity:.5}
 .post{background:var(--pnl);border:1px solid var(--bd);border-radius:8px;overflow:hidden}
 .post .imgwrap{background:#080a0f;display:flex;justify-content:center;max-height:78vh;overflow:hidden}
 .post img,.post video{max-width:100%;max-height:78vh;object-fit:contain;display:block}
@@ -91,15 +79,14 @@ table.t{width:100%;border-collapse:collapse;font-size:12px}
 table.t th{text-align:left;font-size:11px;color:var(--mut);font-weight:500;padding:7px 8px;border-bottom:1px solid var(--bd)}
 table.t td{padding:7px 8px;border-bottom:1px solid var(--bd);font-family:ui-monospace,monospace;font-size:11px}
 table.t td.n{font-family:inherit;font-size:12px}
-.field{margin-bottom:11px}
-.field label{display:block;font-size:11px;color:var(--mut);margin-bottom:4px}
+.field{margin-bottom:11px}.field label{display:block;font-size:11px;color:var(--mut);margin-bottom:4px}
 .field input,.field textarea{width:100%;background:#0a0d13;border:1px solid var(--bd);border-radius:6px;padding:8px 10px;color:var(--fg);font-size:12px;font-family:inherit}
 .field textarea{min-height:70px;resize:vertical}
-h2.vt{font-size:17px;font-weight:500;margin:0 0 4px}
-p.vd{font-size:12px;color:var(--mut);margin:0 0 14px}
+h2.vt{font-size:17px;font-weight:500;margin:0 0 4px}p.vd{font-size:12px;color:var(--mut);margin:0 0 14px}
 .footer{padding:12px;font-size:11px;color:var(--mut);border-top:1px solid var(--bd);background:var(--pnl)}
 .toastwrap{position:absolute;top:0;left:0;right:0;display:flex;justify-content:center;pointer-events:none;z-index:99}
 .toastwrap span{background:#000;color:#fff;font-size:11px;padding:6px 12px;border-radius:0 0 6px 6px}
+.ok{color:#4ade80}.bad{color:#f87171}
 </style>
 </head>
 <body>
@@ -110,91 +97,93 @@ p.vd{font-size:12px;color:var(--mut);margin:0 0 14px}
       <span>Rules<b>America</b></span>
     </div>
     <div class="searchbox">
-      <input id="q" placeholder="tags — space = and, -tag = exclude, score:>=50" autocomplete="off" spellcheck="false">
+      <input id="q" placeholder="tags — space = and, -tag = exclude" autocomplete="off" spellcheck="false">
       <div class="ac" id="ac"></div>
       <button onclick="submitSearch()">Search</button>
     </div>
     <div class="tb-right">
-      <select id="sort" onchange="submitSearch()">
-        <option value="">Newest</option>
-        <option value="sort:score:desc">Top scored</option>
-        <option value="sort:random">Random</option>
-      </select>
-      <button class="ico" title="Favorites" onclick="go('favorites')">★<span id="favc"></span></button>
-      <button class="ico" title="Settings" onclick="go('settings')">⚙</button>
+      <select id="sort" onchange="submitSearch()"><option value="">Newest</option><option value="sort:score:desc">Top</option><option value="sort:random">Random</option></select>
+      <button class="ico" onclick="go('favorites')">★<span id="favc"></span></button>
+      <button class="ico" onclick="go('settings')">⚙</button>
     </div>
   </div>
-
   <div class="navrow">
     <a href="#" data-v="posts" onclick="go('posts');return false">Posts</a>
     <a href="#" data-v="tags" onclick="go('tags');return false">Tags</a>
-    <a href="#" data-v="artists" onclick="go('artists');return false">Artists</a>
     <a href="#" data-v="favorites" onclick="go('favorites');return false">Favorites</a>
     <a href="#" data-v="settings" onclick="go('settings');return false">Settings</a>
-    <a href="#" data-v="about" onclick="go('about');return false">About</a>
-    <div class="spacer"></div>
-    <span class="status" id="status">idle</span>
+    <a href="#" data-v="net" onclick="go('net');return false">Network</a>
+    <div class="spacer"></div><span class="status" id="status">idle</span>
   </div>
-
   <div class="layout">
     <aside>
-      <div class="box"><h4>popular tags</h4><div id="poptags" class="tagcol">loading…</div></div>
-      <div class="box"><h4>search syntax</h4>
-        <ul class="syntax">
-          <li><code>a b</code> both tags</li>
-          <li><code>-a</code> exclude a</li>
-          <li><code>score:>=100</code> min score</li>
-          <li><code>sort:score</code> order</li>
-        </ul>
-      </div>
-      <div class="box"><h4>blacklist <span id="blc" class="dim"></span></h4><div id="blview" class="tagcol"></div></div>
+      <div class="box"><h4>popular tags</h4><div id="poptags" class="tagcol">…</div></div>
+      <div class="box"><h4>relay</h4><div id="relayinfo" class="dim" style="font-size:11px">not chosen</div></div>
     </aside>
     <main><div id="view"></div></main>
   </div>
-
-  <div class="footer">live from <a href="https://rule34.xxx" target="_blank" rel="noopener">rule34.xxx</a> · unofficial front end · favorites stored on your device</div>
+  <div class="footer">unofficial front end · <a href="https://rule34.xxx" target="_blank" rel="noopener">rule34.xxx</a> · data via public CORS relays</div>
   <div class="toastwrap" id="tw"></div>
 </div>
 
 <script>
 const HOST="https://api.rule34.xxx/index.php";
-const PROXIES=[
-  u=>u,
-  u=>"https://api.allorigins.win/raw?url="+encodeURIComponent(u),
-  u=>"https://corsproxy.io/?url="+encodeURIComponent(u),
-  u=>"https://cors.isomorphic-git.org/"+u
+const RELAYS=[
+  {n:"direct",       f:u=>u},
+  {n:"codetabs",     f:u=>"https://api.codetabs.com/v1/proxy/?quest="+encodeURIComponent(u)},
+  {n:"allorigins",   f:u=>"https://api.allorigins.win/raw?url="+encodeURIComponent(u)},
+  {n:"corsproxy.io", f:u=>"https://corsproxy.io/?url="+encodeURIComponent(u)},
+  {n:"isomorphic",   f:u=>"https://cors.isomorphic-git.org/"+u},
+  {n:"whatever",     f:u=>"https://whateverorigin.org/get?url="+encodeURIComponent(u)},
+  {n:"allorigins-j", f:u=>"https://api.allorigins.win/get?url="+encodeURIComponent(u)},
+  {n:"cors.eu.org",  f:u=>"https://cors.eu.org/"+u},
+  {n:"corsfix",      f:u=>"https://proxy.corsfix.com/?"+u}
 ];
-const $=s=>document.querySelector(s);
-const V=()=>$("#view");
+const $=s=>document.querySelector(s), V=()=>$("#view");
 const LS=k=>{try{return JSON.parse(localStorage.getItem("ra_"+k))||null}catch(e){return null}};
 const LSset=(k,v)=>localStorage.setItem("ra_"+k,JSON.stringify(v));
+const state={view:"posts",tags:[],sort:"",page:0,posts:[],loading:false,done:false,
+  favs:LS("favs")||[],bl:LS("bl")||[],custom:LS("custom")||"",relay:LS("relay")||""};
 
-const state={
-  view:"posts", tags:[], sort:"", page:0, posts:[], loading:false, done:false,
-  favs:LS("favs")||[], bl:LS("bl")||[], post:null
-};
+function toast(m){const w=$("#tw"),s=document.createElement("span");s.textContent=m;w.appendChild(s);setTimeout(()=>s.remove(),2000)}
+function setStatus(t,c){const e=$("#status");e.textContent=t;e.className="status "+(c||"")}
+function relayInfo(){const e=$("#relayinfo");e.textContent=state.relay?("using "+state.relay):"not chosen";e.className=state.relay?"ok":"dim";e.style.fontSize="11px"}
 
-function toast(m){const w=$("#tw");const s=document.createElement("span");s.textContent=m;w.appendChild(s);setTimeout(()=>s.remove(),2000)}
-function setStatus(t,cls){const e=$("#status");e.textContent=t;e.className="status "+(cls||"")}
+function buildUrl(params){return HOST+"?"+new URLSearchParams(params).toString()}
 
-async function get(params,timeout=9000){
-  const url=HOST+"?"+new URLSearchParams(params).toString();
-  let lastErr="network";
-  for(const p of PROXIES){
-    const ctl=new AbortController();
-    const to=setTimeout(()=>ctl.abort(),timeout);
+async function hit(relay,url,timeout){
+  const ctl=new AbortController(),to=setTimeout(()=>ctl.abort(),timeout);
+  try{
+    const r=await fetch(relay.f(url),{signal:ctl.signal,headers:{Accept:"application/json,text/plain,*/*"}});
+    clearTimeout(to);
+    if(!r.ok)throw new Error("http "+r.status);
+    let txt=await r.text();
+    const t=txt.trim();
+    if(!t)throw new Error("empty");
+    if(t[0]==="{"){try{const o=JSON.parse(t);if(typeof o.contents==="string")txt=o.contents}catch(e){}}
+    const s=txt.trim();
+    if(!s||(s[0]!=="["&&s[0]!=="{"))throw new Error("not json");
+    const j=JSON.parse(s);
+    return Array.isArray(j)?j:(j.post||j.tag||[]);
+  }finally{clearTimeout(to)}
+}
+
+async function get(params,timeout=6000){
+  const url=buildUrl(params);
+  const order=[];
+  if(state.custom)order.push({n:"custom",f:u=>state.custom+encodeURIComponent(u)});
+  const preferred=RELAYS.find(r=>r.n===state.relay);
+  if(preferred)order.push(preferred);
+  RELAYS.forEach(r=>{if(r!==preferred)order.push(r)});
+  let last="failed";
+  for(const r of order){
     try{
-      const r=await fetch(p(url),{signal:ctl.signal,headers:{Accept:"application/json"}});
-      clearTimeout(to);
-      if(!r.ok)throw new Error("http "+r.status);
-      const txt=await r.text();
-      const t=txt.trim();
-      if(!t||t[0]!=="["&&t[0]!=="{")throw new Error("not json");
-      const j=JSON.parse(t);
-      return Array.isArray(j)?j:(j.post||j.tag||[]);
-    }catch(e){clearTimeout(to);lastErr=e.message||"fail"}
+      const out=await hit(r,url,timeout);
+      if(state.relay!==r.n){state.relay=r.n;LSset("relay",r.n);relayInfo()}
+      return out;
+    }catch(e){last=r.n+": "+(e.message||"fail")}
   }
-  throw new Error(lastErr);
+  throw new Error(last);
 }
 const qPost=(tags,pid,limit)=>get({page:"dapi",s:"post",q:"index",json:"1",limit:String(limit),pid:String(pid),tags:tags});
 
@@ -202,50 +191,27 @@ const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;"
 const isVid=u=>/\.(mp4|webm)$/i.test(u||"");
 const rAbbr=r=>({explicit:"E",questionable:"Q",safe:"S"}[r]||"?");
 
-function parseQuery(q){
-  const out={tags:[],minScore:null,exclude:[]};
+function parseQuery(q){const o={tags:[],minScore:null,exclude:[]};
   q.trim().split(/\s+/).filter(Boolean).forEach(t=>{
-    if(t.startsWith("score:>="))out.minScore=parseInt(t.slice(7),10);
-    else if(t.startsWith("-"))out.exclude.push(t.slice(1));
-    else if(t.startsWith("sort:")){}
-    else out.tags.push(t);
-  });
-  return out;
-}
-function buildTags(){
-  const t=[...state.tags,...state.bl.map(x=>"-"+x)];
-  if(state.sort)t.push(state.sort);
-  return t.join(" ");
-}
-function filterPosts(list){
-  const min=state.minScore;
-  return list.filter(p=>{
-    const tags=(p.tags||"").toLowerCase().split(/\s+/);
-    if(state.bl.some(b=>tags.includes(b.toLowerCase())))return false;
-    if(min!=null&&(+p.score||0)<min)return false;
-    return true;
-  });
-}
+    if(t.startsWith("score:>="))o.minScore=parseInt(t.slice(7),10);
+    else if(t.startsWith("-"))o.exclude.push(t.slice(1));
+    else if(t.startsWith("sort:")){} else o.tags.push(t)});
+  return o}
+function buildTags(){const t=[...state.tags,...state.bl.map(x=>"-"+x)];if(state.sort)t.push(state.sort);return t.join(" ")}
+function filterPosts(l){const min=state.minScore;
+  return l.filter(p=>{const tg=(p.tags||"").toLowerCase().split(/\s+/);
+    if(state.bl.some(b=>tg.includes(b.toLowerCase())))return false;
+    if(min!=null&&(+p.score||0)<min)return false;return true})}
 
 function renderNav(){
   document.querySelectorAll(".navrow a").forEach(a=>a.classList.toggle("on",a.dataset.v===state.view));
-  const c=$("#favc");c.textContent=state.favs.length;c.classList.toggle("on",state.favs.length>0);
-  $("#blc").textContent=state.bl.length?state.bl.length:"";
-  $("#blview").innerHTML=state.bl.length
-    ? state.bl.map(t=>`<a href="#" onclick="rmBl('${esc(t)}');return false">${esc(t.replace(/_/g," "))} <span class="c">×</span></a>`).join("")
-    : `<span class="dim" style="font-size:11px">none</span>`;
-}
-function skeleton(n){return `<div class="grid">${Array(n).fill(`<div class="skel"></div>`).join("")}</div>`}
-
-function card(p){
-  const thumb=p.preview_url||p.sample_url||p.file_url;
-  return `<div class="card" onclick="openPost(${p.id})">
-    <span class="rt ${esc(p.rating)}">${rAbbr(p.rating)}</span>
-    <img class="thumb" loading="lazy" src="${esc(thumb)}" alt="" onerror="this.style.opacity=.25">
-    ${isVid(p.file_url)?`<span class="vid">▶</span>`:""}
-    <div class="ft"><span>#${p.id}</span><span class="sv" onclick="event.stopPropagation();fav(${p.id})">${state.favs.includes(p.id)?"★":"☆"} ${p.score||0}</span></div>
-  </div>`;
-}
+  const c=$("#favc");c.textContent=state.favs.length;c.classList.toggle("on",state.favs.length>0)}
+function skeleton(n){return `<div class="grid">${Array(n).fill('<div class="skel"></div>').join("")}</div>`}
+function card(p){const th=p.preview_url||p.sample_url||p.file_url;
+  return `<div class="card" onclick="openPost(${p.id})"><span class="rt ${esc(p.rating)}">${rAbbr(p.rating)}</span>
+    <img class="thumb" loading="lazy" src="${esc(th)}" alt="" onerror="this.style.opacity=.2">
+    ${isVid(p.file_url)?'<span class="vid">▶</span>':""}
+    <div class="ft"><span>#${p.id}</span><span class="sv" onclick="event.stopPropagation();fav(${p.id})">${state.favs.includes(p.id)?"★":"☆"} ${p.score||0}</span></div></div>`}
 
 async function loadPosts(reset){
   if(state.loading)return;
@@ -253,24 +219,23 @@ async function loadPosts(reset){
   state.loading=true;setStatus("loading…");
   try{
     const data=await qPost(buildTags(),state.page,42);
-    const fresh=filterPosts(data||[]);
-    state.posts=state.posts.concat(fresh);
+    state.posts=state.posts.concat(filterPosts(data||[]));
     state.page++;
     if(!data||data.length<42)state.done=true;
-    setStatus(`${state.posts.length} loaded`,"ok");
-    paintGrid();
+    setStatus(state.posts.length+" loaded","ok");paintGrid();
   }catch(e){
-    setStatus("api error","err");
-    if(!state.posts.length){
-      V().innerHTML=`<div class="err"><b>Couldn't reach rule34.xxx.</b><br>${esc(e.message)} — the API blocks some networks and every public CORS relay is busy. Retry, or open the source site directly.<br><button onclick="loadPosts(true)">Retry</button></div>`;
-    }else toast("load failed");
+    setStatus("blocked","err");
+    if(!state.posts.length)V().innerHTML=`<div class="err"><b>No relay answered.</b><br><code>${esc(e.message)}</code>
+      <p style="margin:10px 0 0">Every free CORS relay refused or timed out. Open the Network tab to see which ones fail, or set your own relay in Settings.</p>
+      <button onclick="loadPosts(true)">Retry all</button> <button onclick="go('net')" style="background:#3b82f6">Network test</button>
+      <p style="margin:10px 0 0"><a href="https://rule34.xxx" target="_blank" rel="noopener" style="color:#93c5fd">open rule34.xxx directly</a></p></div>`;
+    else toast("load failed");
   }finally{state.loading=false}
 }
 
 function paintGrid(){
   const chips=state.tags.map(t=>`<span class="chip">${esc(t.replace(/_/g," "))}<i onclick="rmTag('${esc(t)}')">×</i></span>`).join("");
-  V().innerHTML=`
-    ${chips?`<div class="chips" style="margin-bottom:10px">${chips}</div>`:""}
+  V().innerHTML=`${chips?`<div class="chips" style="margin-bottom:10px">${chips}</div>`:""}
     <div class="bar"><span class="res">${state.posts.length} posts${state.tags.length?" · "+esc(state.tags.join(" ")):" · latest"}</span>
       <span class="res">${state.bl.length?state.bl.length+" blacklisted":""}</span></div>
     ${state.posts.length?`<div class="grid">${state.posts.map(card).join("")}</div>`:`<div class="empty">no results. loosen the tags or <a href="#" onclick="go('posts');return false">reset</a>.</div>`}
@@ -278,157 +243,106 @@ function paintGrid(){
 }
 
 async function openPost(id){
-  state.view="post";renderNav();
-  V().innerHTML=skeleton(1);
+  state.view="post";renderNav();V().innerHTML=skeleton(1);
   const hit=state.posts.find(p=>p.id==id)||{id};
   const media=hit.file_url||hit.sample_url||hit.preview_url||"";
   const tags=(hit.tags||"").split(/\s+/).filter(Boolean);
-  const tagHtml=tags.map(t=>`<a href="#" onclick="addTag('${esc(t)}');return false">${esc(t.replace(/_/g," "))}</a>`).join("");
-  V().innerHTML=`<div class="post">
-    <div class="imgwrap">${isVid(media)
-      ? `<video src="${esc(media)}" controls autoplay loop muted playsinline poster="${esc(hit.preview_url||"")}"></video>`
-      : `<img src="${esc(media)}" alt="" onerror="if(this.src!=='${esc(hit.preview_url||"")}')this.src='${esc(hit.preview_url||"")}'">`}</div>
-    <div class="body">
-      <h3>${esc((tags.filter(t=>!state.tags.includes(t)).slice(0,3).join(" ").replace(/_/g," "))||"post #"+hit.id)}</h3>
-      <div class="meta"><span>#${hit.id}</span><span>${esc(hit.rating||"?")}</span><span>${hit.score||0} pts</span><span>${hit.width||"?"}×${hit.height||"?"}</span></div>
-      <div class="tags" id="ptags">${tagHtml||"<span class='dim'>no tags returned</span>"}</div>
-      <div class="acts">
-        <button class="red" onclick="fav(${hit.id},true)">${state.favs.includes(+hit.id)?"★ saved":"☆ favorite"}</button>
-        <a href="${esc(hit.file_url||media)}" target="_blank" rel="noopener">open original</a>
-        ${hit.source?`<a href="${esc(hit.source)}" target="_blank" rel="noopener">source</a>`:""}
-        <button onclick="go('posts')">← back to results</button>
-      </div>
-    </div></div>`;
+  V().innerHTML=`<div class="post"><div class="imgwrap">${isVid(media)
+    ?`<video src="${esc(media)}" controls autoplay loop muted playsinline poster="${esc(hit.preview_url||"")}"></video>`
+    :`<img src="${esc(media)}" alt="" onerror="if(this.src!=='${esc(hit.preview_url||"")}')this.src='${esc(hit.preview_url||"")}'">`}</div>
+    <div class="body"><h3>${esc(tags.filter(t=>!state.tags.includes(t)).slice(0,3).join(" ").replace(/_/g," ")||"post #"+hit.id)}</h3>
+    <div class="meta"><span>#${hit.id}</span><span>${esc(hit.rating||"?")}</span><span>${hit.score||0} pts</span><span>${hit.width||"?"}×${hit.height||"?"}</span></div>
+    <div class="tags">${tags.map(t=>`<a href="#" onclick="addTag('${esc(t)}');return false">${esc(t.replace(/_/g," "))}</a>`).join("")}</div>
+    <div class="acts"><button class="red" onclick="fav(${hit.id},true)">${state.favs.includes(+hit.id)?"★ saved":"☆ favorite"}</button>
+      <a href="${esc(hit.file_url||media)}" target="_blank" rel="noopener">open original</a>
+      ${hit.source?`<a href="${esc(hit.source)}" target="_blank" rel="noopener">source</a>`:""}
+      <button onclick="go('posts')">← back</button></div></div></div>`;
   window.scrollTo({top:0,behavior:"smooth"});
 }
 
-function addTag(t){
-  if(!state.tags.includes(t))state.tags.push(t);
-  syncInput();go("posts");loadPosts(true);
-}
+function addTag(t){if(!state.tags.includes(t))state.tags.push(t);syncInput();go("posts");loadPosts(true)}
 function rmTag(t){state.tags=state.tags.filter(x=>x!==t);syncInput();loadPosts(true)}
-function rmBl(t){state.bl=state.bl.filter(x=>x!==t);LSset("bl",state.bl);renderNav();if(state.view==="posts")loadPosts(true)}
+function rmBl(t){state.bl=state.bl.filter(x=>x!==t);LSset("bl",state.bl);renderNav()}
 function syncInput(){$("#q").value=[...state.tags,...state.bl.map(b=>"-"+b)].join(" ")}
-function submitSearch(){
-  const p=parseQuery($("#q").value);
+function submitSearch(){const p=parseQuery($("#q").value);
   state.tags=p.tags;state.bl=p.exclude;state.minScore=p.minScore;state.sort=$("#sort").value;
-  LSset("bl",state.bl);renderNav();go("posts");loadPosts(true);
-}
-function fav(id,rerender){
-  id=+id;
+  LSset("bl",state.bl);renderNav();go("posts");loadPosts(true)}
+function fav(id,re){id=+id;
   if(state.favs.includes(id)){state.favs=state.favs.filter(x=>x!==id);toast("unfavorited")}
   else{state.favs.push(id);toast("saved")}
   LSset("favs",state.favs);renderNav();
-  if(rerender)openPost(id);else if(state.view==="posts")paintGrid();
-}
-function go(v){state.view=v;state.post=null;renderNav();paint();if(v==="posts"&&!state.posts.length)loadPosts(true);window.scrollTo({top:0,behavior:"smooth"})}
+  if(re)openPost(id);else if(state.view==="posts")paintGrid()}
+function go(v){state.view=v;renderNav();paint();if(v==="posts"&&!state.posts.length)loadPosts(true);window.scrollTo({top:0,behavior:"smooth"})}
 
 async function paintTags(){
-  V().innerHTML=`<h2 class="vt">tags</h2><p class="vd">Type to search the tag database live.</p>
-    <div class="field"><input id="tq" placeholder="tag name…" oninput="tagSearch()"></div><div id="tres"></div>`;
-  try{
-    const rows=await get({page:"dapi",s:"tag",q:"index",json:"1",limit:"60",orderby:"count"});
-    $("#tres").innerHTML=tableTags(rows);
-  }catch(e){$("#tres").innerHTML=`<div class="err">tag index unavailable — ${esc(e.message)}</div>`}
-}
-async function tagSearch(){
-  const v=$("#tq").value.trim();
-  if(!v)return;
-  try{
-    const rows=await get({page:"dapi",s:"tag",q:"index",json:"1",limit:"40",name_pattern:v.replace(/\s+/g,"_")+"*"});
-    $("#tres").innerHTML=tableTags(rows);
-  }catch(e){$("#tres").innerHTML=`<div class="err">${esc(e.message)}</div>`}
-}
+  V().innerHTML=`<h2 class="vt">tags</h2><p class="vd">live tag database search</p>
+    <div class="field"><input id="tq" placeholder="tag…" oninput="tagSearch()"></div><div id="tres"></div>`;
+  try{const rows=await get({page:"dapi",s:"tag",q:"index",json:"1",limit:"60",orderby:"count"});$("#tres").innerHTML=tableTags(rows)}
+  catch(e){$("#tres").innerHTML=`<div class="err">${esc(e.message)}</div>`}}
+async function tagSearch(){const v=$("#tq").value.trim();if(!v)return;
+  try{const rows=await get({page:"dapi",s:"tag",q:"index",json:"1",limit:"40",name_pattern:v.replace(/\s+/g,"_")+"*"});$("#tres").innerHTML=tableTags(rows)}
+  catch(e){$("#tres").innerHTML=`<div class="err">${esc(e.message)}</div>`}}
 function tableTags(rows){
   if(!rows||!rows.length)return `<div class="empty">no matching tags</div>`;
-  return `<table class="t"><tr><th>tag</th><th>type</th><th>posts</th></tr>${rows.map(r=>`<tr>
-    <td class="n"><a href="#" onclick="addTag('${esc(r.name)}');return false">${esc(r.name.replace(/_/g," "))}</a></td>
-    <td>${esc(r.type||"general")}</td><td>${(+r.count||0).toLocaleString()}</td></tr>`).join("")}</table>`;
-}
-function paintArtists(){
-  V().innerHTML=`<h2 class="vt">artists</h2><p class="vd">Every artist tag on the board, most prolific first.</p>
-    <div id="ares">${skeleton(3)}</div>`;
-  get({page:"dapi",s:"tag",q:"index",json:"1",limit:"100",type:"artist",orderby:"count"})
-    .then(rows=>{$("#ares").innerHTML=rows&&rows.length?`<table class="t"><tr><th>artist</th><th>posts</th></tr>${rows.map(r=>`<tr><td class="n"><a href="#" onclick="addTag('${esc(r.name)}');return false">${esc(r.name)}</a></td><td>${(+r.count||0).toLocaleString()}</td></tr>`).join("")}</table>`:`<div class="empty">none</div>`})
-    .catch(e=>{$("#ares").innerHTML=`<div class="err">${esc(e.message)}</div>`});
-}
+  return `<table class="t"><tr><th>tag</th><th>type</th><th>posts</th></tr>${rows.map(r=>`<tr><td class="n"><a href="#" onclick="addTag('${esc(r.name)}');return false">${esc(r.name.replace(/_/g," "))}</a></td><td>${esc(r.type||"general")}</td><td>${(+r.count||0).toLocaleString()}</td></tr>`).join("")}</table>`}
+
 function paintFavs(){
-  if(!state.favs.length){V().innerHTML=`<h2 class="vt">favorites</h2><div class="empty">nothing saved yet. hit ☆ on any post.</div>`;return}
-  V().innerHTML=`<h2 class="vt">favorites</h2><p class="vd">${state.favs.length} saved on this device.</p>
-    <div id="fres">${skeleton(4)}</div>`;
+  if(!state.favs.length){V().innerHTML=`<h2 class="vt">favorites</h2><div class="empty">nothing saved yet.</div>`;return}
+  V().innerHTML=`<h2 class="vt">favorites</h2><p class="vd">${state.favs.length} saved on this device.</p><div id="fres">${skeleton(4)}</div>`;
   Promise.all(state.favs.slice(-60).reverse().map(id=>qPost("id:"+id,0,1).catch(()=>[])))
-    .then(all=>{
-      const rows=all.flat().filter(Boolean);
-      $("#fres").innerHTML=rows.length?`<div class="grid">${rows.map(card).join("")}</div>`:`<div class="empty">favorites couldn't be fetched right now.</div>`;
-    });
-}
+    .then(a=>{const r=a.flat().filter(Boolean);
+      $("#fres").innerHTML=r.length?`<div class="grid">${r.map(card).join("")}</div>`:`<div class="empty">couldn't fetch favorites.</div>`})}
+
 function paintSettings(){
-  V().innerHTML=`<h2 class="vt">settings</h2><p class="vd">Stored in this browser only.</p>
-    <div class="field"><label>blacklist — one tag per line, hidden from every result</label>
-      <textarea id="blin">${esc(state.bl.join("\n"))}</textarea></div>
-    <button class="more" style="margin:0 0 12px" onclick="saveBl()">save blacklist</button>
-    <div class="field"><label>favorites (${state.favs.length})</label>
-      <input readonly value="${esc(state.favs.join(", "))}"></div>
-    <button class="more" style="margin:0" onclick="if(confirm('clear favorites?')){state.favs=[];LSset('favs',[]);renderNav();paintSettings()}">clear favorites</button>`;
-}
-function saveBl(){
+  V().innerHTML=`<h2 class="vt">settings</h2><p class="vd">stored in this browser only</p>
+    <div class="field"><label>custom relay — your own CORS proxy prefix, tried first (the url is appended url-encoded)</label>
+      <input id="cin" value="${esc(state.custom)}" placeholder="https://my-proxy.example/?url="></div>
+    <div class="field"><label>blacklist — one tag per line</label><textarea id="blin">${esc(state.bl.join("\n"))}</textarea></div>
+    <button class="more" style="margin:0 0 12px" onclick="saveSet()">save</button>
+    <button class="more" style="margin:0" onclick="if(confirm('clear favorites?')){state.favs=[];LSset('favs',[]);renderNav();paintSettings()}">clear favorites (${state.favs.length})</button>`}
+function saveSet(){
+  state.custom=$("#cin").value.trim();
   state.bl=$("#blin").value.split(/[\n,]+/).map(s=>s.trim().replace(/\s+/g,"_")).filter(Boolean);
-  LSset("bl",state.bl);renderNav();toast("blacklist saved");syncInput();
-}
-function paintAbout(){
-  V().innerHTML=`<h2 class="vt">about</h2>
-    <p class="vd">RulesAmerica is a single-file front end that talks straight to the rule34.xxx JSON API. No account, no tracking — favorites and blacklist live in your browser's localStorage.</p>
-    <table class="t">
-      <tr><td class="n">data source</td><td>api.rule34.xxx</td></tr>
-      <tr><td class="n">search</td><td>space = and · -tag = exclude · score:>=n</td></tr>
-      <tr><td class="n">media</td><td>images and webm/mp4 play inline</td></tr>
-      <tr><td class="n">limits</td><td>42 per page</td></tr>
-    </table>`;
+  LSset("custom",state.custom);LSset("bl",state.bl);renderNav();toast("saved")}
+
+async function paintNet(){
+  V().innerHTML=`<h2 class="vt">network</h2><p class="vd">each relay is pinged once with a 1-post query. green = usable.</p>
+    <table class="t" id="nt"><tr><th>relay</th><th>result</th></tr>
+    ${RELAYS.map((r,i)=>`<tr><td class="n">${r.n}</td><td id="r${i}" class="dim">waiting</td></tr>`).join("")}</table>
+    <p class="vd" style="margin-top:12px">if only "direct" fails, it's CORS. if everything fails, the sandbox or your network is blocking outbound requests — save the file and open it in a normal tab.</p>`;
+  for(let i=0;i<RELAYS.length;i++){
+    const el=$("#r"+i);
+    try{
+      const rows=await hit(RELAYS[i],buildUrl({page:"dapi",s:"post",q:"index",json:"1",limit:"1"}),5000);
+      el.className="ok";el.textContent="ok · "+rows.length+" row(s)";
+      if(!state.relay){state.relay=RELAYS[i].n;LSset("relay",RELAYS[i].n);relayInfo()}
+    }catch(e){el.className="bad";el.textContent="fail · "+e.message}
+  }
 }
 
-function paint(){
-  if(state.view==="posts"){if(!state.posts.length)loadPosts(true);else paintGrid()}
-  else if(state.view==="tags")paintTags();
-  else if(state.view==="artists")paintArtists();
-  else if(state.view==="favorites")paintFavs();
-  else if(state.view==="settings")paintSettings();
-  else if(state.view==="about")paintAbout();
-}
+function paint(){ if(state.view==="posts"){state.posts.length?paintGrid():loadPosts(true)}
+  else if(state.view==="tags")paintTags(); else if(state.view==="favorites")paintFavs();
+  else if(state.view==="settings")paintSettings(); else if(state.view==="net")paintNet() }
 
 let acT=null;
-$("#q").addEventListener("input",()=>{
-  clearTimeout(acT);
+$("#q").addEventListener("input",()=>{clearTimeout(acT);
   const v=$("#q").value.trim().split(/\s+/).pop().replace(/^-/,"");
   if(v.length<2){$("#ac").classList.remove("on");return}
-  acT=setTimeout(async()=>{
-    try{
-      const rows=await get({page:"dapi",s:"tag",q:"index",json:"1",limit:"10",name_pattern:v.replace(/\s+/g,"_")+"*"},5000);
-      if(!rows.length){$("#ac").classList.remove("on");return}
-      $("#ac").innerHTML=rows.map(r=>`<div onclick="pickAc('${esc(r.name)}')"><span>${esc(r.name.replace(/_/g," "))}</span><span class="c">${(+r.count||0).toLocaleString()}</span></div>`).join("");
-      $("#ac").classList.add("on");
-    }catch(e){$("#ac").classList.remove("on")}
-  },320);
-});
-function pickAc(name){
-  const parts=$("#q").value.trim().split(/\s+/);
-  parts[parts.length-1]=name;
-  $("#q").value=parts.join(" ")+" ";
-  $("#ac").classList.remove("on");$("#q").focus();
-}
-$("#q").addEventListener("keydown",e=>{
-  if(e.key==="Enter"){$("#ac").classList.remove("on");submitSearch()}
-  if(e.key==="Escape")$("#ac").classList.remove("on");
-});
+  acT=setTimeout(async()=>{try{
+    const rows=await get({page:"dapi",s:"tag",q:"index",json:"1",limit:"10",name_pattern:v.replace(/\s+/g,"_")+"*"},5000);
+    if(!rows.length){$("#ac").classList.remove("on");return}
+    $("#ac").innerHTML=rows.map(r=>`<div onclick="pickAc('${esc(r.name)}')"><span>${esc(r.name.replace(/_/g," "))}</span><span class="c">${(+r.count||0).toLocaleString()}</span></div>`).join("");
+    $("#ac").classList.add("on")}catch(e){$("#ac").classList.remove("on")}},320)});
+function pickAc(n){const p=$("#q").value.trim().split(/\s+/);p[p.length-1]=n;$("#q").value=p.join(" ")+" ";$("#ac").classList.remove("on")}
+$("#q").addEventListener("keydown",e=>{if(e.key==="Enter"){$("#ac").classList.remove("on");submitSearch()}if(e.key==="Escape")$("#ac").classList.remove("on")});
 document.addEventListener("click",e=>{if(!e.target.closest(".searchbox"))$("#ac").classList.remove("on")});
 
-(async()=>{
-  try{
-    const rows=await get({page:"dapi",s:"tag",q:"index",json:"1",limit:"22",orderby:"count"});
-    $("#poptags").innerHTML=rows.map(r=>`<a href="#" onclick="addTag('${esc(r.name)}');return false"><span>${esc(r.name.replace(/_/g," "))}</span><span class="c">${(+r.count||0).toLocaleString()}</span></a>`).join("");
-  }catch(e){$("#poptags").innerHTML=`<span class="dim" style="font-size:11px">unavailable</span>`}
-})();
+(async()=>{try{
+  const rows=await get({page:"dapi",s:"tag",q:"index",json:"1",limit:"20",orderby:"count"});
+  $("#poptags").innerHTML=rows.map(r=>`<a href="#" onclick="addTag('${esc(r.name)}');return false"><span>${esc(r.name.replace(/_/g," "))}</span><span class="c">${(+r.count||0).toLocaleString()}</span></a>`).join("")
+}catch(e){$("#poptags").innerHTML='<span class="dim" style="font-size:11px">unavailable</span>'}})();
 
-renderNav();loadPosts(true);
+renderNav();relayInfo();loadPosts(true);
 </script>
 </body>
 </html>
